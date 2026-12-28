@@ -1,0 +1,44 @@
+{
+ "jobs": [
+  {
+   "title": "Mid-Market Account Executive - Public Sector  (Northeast)",
+   "companyName": "Samsara",
+   "companySlug": "samsara",
+   "companyLogo": "https://cdn-images.himalayas.app/ipyxawvtrc5dl5owsm0gmjjbj7w3",
+   "employmentType": "Full Time",
+   "minSalary": 152000,
+   "maxSalary": 190000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Account-Executive",
+    "Mid-Market-Account-Executive",
+    "Public-Sector-Account-Executive",
+    "Saas-Account-Executive",
+    "Territory-Account-Executive"
+   ],
+   "parentCategories": [
+    "Sales"
+   ],
+   "pubDate": 1798362145,
+   "expiryDate": 1803546145,
+   "applicationLink": "https://himalayas.app/companies/samsara/jobs/mid-market-account-executive-public-sector-northeast?utm_source=api",
+   "guid": "https://himalayas.app/companies/samsara/jobs/mid-market-account-executive-public-sector-northeast"
+  }
+ ]
+}

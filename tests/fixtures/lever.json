@@ -1,0 +1,36 @@
+[
+ {
+  "categories": {
+   "commitment": "Full-time",
+   "location": "London, United Kingdom",
+   "team": "Dev",
+   "allLocations": [
+    "London, United Kingdom"
+   ]
+  },
+  "createdAt": 1710188707256,
+  "id": "10dfc8bc-99ad-4ca2-ab76-853cb90a92c2",
+  "text": "Backend Software Engineer - Application Development",
+  "country": "GB",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.lever.co/palantir/10dfc8bc-99ad-4ca2-ab76-853cb90a92c2",
+  "applyUrl": "https://jobs.lever.co/palantir/10dfc8bc-99ad-4ca2-ab76-853cb90a92c2/apply"
+ },
+ {
+  "categories": {
+   "commitment": "Full-time",
+   "location": "New York, NY",
+   "team": "Finance",
+   "allLocations": [
+    "New York, NY"
+   ]
+  },
+  "createdAt": 1793405473562,
+  "id": "4c13fdb2-308e-4185-bb6b-105d7bf38d92",
+  "text": "Finance Operator",
+  "country": "US",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.lever.co/palantir/4c13fdb2-308e-4185-bb6b-105d7bf38d92",
+  "applyUrl": "https://jobs.lever.co/palantir/4c13fdb2-308e-4185-bb6b-105d7bf38d92/apply"
+ }
+]

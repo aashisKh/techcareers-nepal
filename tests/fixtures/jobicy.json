@@ -1,0 +1,54 @@
+{
+ "jobs": [
+  {
+   "id": 172109,
+   "url": "https://jobicy.com/jobs/172109-security-engineer-offensive-security-3",
+   "jobSlug": "172109-security-engineer-offensive-security-3",
+   "jobTitle": "Security Engineer, Offensive Security",
+   "companySlug": "dropbox",
+   "companyName": "Dropbox",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2020/09/WRILS-200923071227-398427.jpg",
+   "jobIndustry": [
+    "Cybersecurity"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobTypeSlugs": [
+    "full-time"
+   ],
+   "jobLevelSlugs": [
+    "director"
+   ],
+   "jobGeo": "Mexico",
+   "jobLevel": "Director",
+   "pubDate": "2026-12-27T07:32:07+00:00",
+   "expiryDate": "2027-01-26T23:59:59+00:00"
+  },
+  {
+   "id": 172115,
+   "url": "https://jobicy.com/jobs/172115-head-of-finance-2",
+   "jobSlug": "172115-head-of-finance-2",
+   "jobTitle": "Head of Finance",
+   "companySlug": "bjak",
+   "companyName": "BJAK",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/3597740ddc1e-221.webp",
+   "jobIndustry": [
+    "Finance & Accounting"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobTypeSlugs": [
+    "full-time"
+   ],
+   "jobLevelSlugs": [
+    "director"
+   ],
+   "jobGeo": "Hong Kong",
+   "jobLevel": "Director",
+   "pubDate": "2026-12-27T07:41:04+00:00",
+   "expiryDate": "2027-01-26T23:59:59+00:00"
+  }
+ ]
+}

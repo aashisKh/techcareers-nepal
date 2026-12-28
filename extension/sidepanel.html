@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TechCareers Nepal</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header id="app-header">
+    <img class="mark" src="icons/icon48.png" alt="">
+    <h1>TechCareers Nepal</h1>
+  </header>
+  <section>
+  <div class="tabs">
+    <button type="button" id="tab-nepal">Nepal</button>
+    <button type="button" id="tab-international">International</button>
+  </div>
+  <div class="tools" id="tools">
+    <form id="search" role="search">
+        <input id="filter" type="search" placeholder="Search: QA, React..." aria-label="Search jobs">
+        <button type="submit" class="primary" aria-label="Search" title="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="M15.5 15.5L20 20" />
+          </svg>
+        </button>
+      </form>
+      <button type="button" id="refresh">Refresh</button>
+  </div>
+  <div id="filters" hidden>
+    <label class="check"><input id="open-nepal" type="checkbox"> Open to Nepal</label>
+    <label class="check"><input id="qa-only" type="checkbox"> QA jobs only</label>
+    <label class="check"><input id="hide-senior" type="checkbox"> Hide senior and lead</label>
+  </div>
+  <p id="status" role="status"></p>
+  <div id="jobs"></div>
+    <nav id="pager" aria-label="Pages" hidden>
+      <button type="button" id="prev">Previous</button>
+      <span id="page-info"></span>
+      <button type="button" id="next">Next</button>
+    </nav>
+  <p id="nepal-links">IT jobs on Nepal sites: </p>
+  </section>
+  <details id="linkedin">
+  <summary>LinkedIn searches</summary>
+  <form id="form">
+    <label>Role
+      <input id="role" type="text" placeholder="QA, Developer..." required maxlength="100">
+    </label>
+    <label>Country <select id="country"></select></label>
+    <label>Posted <select id="period"></select></label>
+    <label>Remind me <select id="remind"></select></label>
+    <div class="actions">
+      <button type="submit">Save</button>
+      <button type="button" id="open" class="primary">Open on LinkedIn</button>
+    </div>
+  </form>
+  <h2>Saved searches</h2>
+  <ul id="list"></ul>
+  <p id="empty">Nothing saved yet.</p>
+  </details>
+  <script type="module" src="jobs-view.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

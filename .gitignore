@@ -1,0 +1,5 @@
+*.zip
+!TechCareers-Nepal-0.5.2.zip
+node_modules/
+panel*.png
+docs/
